@@ -5,5 +5,4 @@ export const NAV_LINKS = [
   { to: '/features', label: 'Features' },
   { to: '/financials', label: 'Financials' },
   { to: '/ai-advisor', label: 'AI Advisor' },
-  { to: '/buyers', label: 'Buyers' },
 ]

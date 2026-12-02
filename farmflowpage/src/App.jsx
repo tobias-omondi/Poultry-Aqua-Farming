@@ -9,7 +9,6 @@ import AboutPage from './components/pages/AboutPage'
 import Features from './components/pages/Features'
 import Financials from './components/pages/Financials'
 import AIAdvisor from './components/pages/AIAdvisor'
-import Buyers from './components/pages/Buyers'
 
 // Start every new page at the top
 function ScrollToTop() {
@@ -31,7 +30,6 @@ function App() {
         <Route path="/features" element={<Features/>} />
         <Route path="/financials" element={<Financials />} />
         <Route path="/ai-advisor" element={<AIAdvisor />} />
-        <Route path="/buyers" element={<Buyers />} />
       </Routes>
     </Router>
   )

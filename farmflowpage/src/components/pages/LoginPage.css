@@ -1,0 +1,112 @@
+/* ══════════════════════════════════════════════════════════════
+   CHAKFARM LANDING PAGE — complete file (light theme, poultry)
+   Replace your whole LandingPage.css with this. Nothing else to paste.
+   Navbar styles live in Navbar.css.
+   ══════════════════════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap');
+
+/* ── TOKENS ── */
+.site-theme,
+:root {
+  --bg: beige;
+  --off-white: #eef3e6;
+  --pale: #e8efdd;
+  --surface: #ffffff;
+  --footer-bg: #e9efe0;
+
+  --sage-light: #2d5a1e;
+  --on-forest: #bfdeb0;
+  --sage: #4f9d3a;
+  --sage-deep: #3d8a2b;
+  --forest: #2d5a1e;
+
+  --amber: #d4731f;
+  --amber-warm: #e48a3a;
+  --amber-pale: rgba(212,115,31,0.12);
+  --amber-light: rgba(212,115,31,0.26);
+
+  --text: #1c2416;
+  --text2: #3d4a33;
+  --text3: #5c6c50;
+  --text4: #7a8a6e;
+
+  --rule: rgba(0,0,0,0.14);
+  --rule-soft: rgba(0,0,0,0.07);
+
+  --white: #ffffff;
+  --red: #c8402f;
+}
+
+.site-theme { background: var(--bg); color: var(--text); min-height: 100vh; }
+body.light-bg { background: #f7f9f3; color: #1c2416; }
+
+/* ── RESET ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'IBM Plex Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+h1, h2, h3, .lg-title, .lg-h1, .lg-species-name, .lg-feature-title, .lg-stat-num, .lg-footer-brand {
+  font-family: 'Bricolage Grotesque', 'IBM Plex Sans', sans-serif;
+}
+.login-page {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 110px 24px 49px;
+    text-align: center;
+    box-sizing: border-box;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    background: var(--surface);
+}
+.login-title {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.05;
+    margin-bottom: 10px;
+}
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+.login-form-group{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+}
+.login-form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text3);
+}
+.login-form-group input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    font-size: 14px;
+}
+.login-form-group input:focus {
+    outline: none;
+    border-color: var(--sage);
+    box-shadow: 0 0 0 2px var(--sage-light);
+    color: var(--text);
+    transition: all 0.3s ease-in-ou;
+}
+.signup-button{
+    padding: 10px 20px;
+    background-color: var(--sage);
+    color: var(--white);
+    border: none;
+    font-size: 15rem;
+}
