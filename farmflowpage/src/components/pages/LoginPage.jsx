@@ -20,7 +20,7 @@ const LoginPage = () => {
               <label htmlfor="password">PASSWORD</label>
               <input type = "password" id="password" name="password" placeholder="Enter Your Password" required />
           </div>
-          <button type="submit" classNamme = "signup-button">Login</button>
+          <button type="submit" className="signup-button">Login</button>
         </form>
         <div className="login-options">
           <button type="button" className= "login-google"> Login with Google</button>

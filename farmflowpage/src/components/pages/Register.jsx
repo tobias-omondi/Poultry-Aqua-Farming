@@ -25,7 +25,7 @@ function readError(data) {
 const Register = () => {
   const navigate = useNavigate()
   const [form, setForm] = useState({
-    fullName: '', email: '', phone: '', farmName: '', password: '', confirm: '',
+    fullName: '', email: '', username: '', phone: '', farmName: '', password: '', confirm: '',
   })
   const [agree, setAgree] = useState(false)
   const [showPw, setShowPw] = useState(false)
@@ -57,14 +57,14 @@ const Register = () => {
 
     setLoading(true)
     try {
-      // CHANGE THIS URL and the field names below to match your Django serializer
-      const res = await fetch('/api/auth/register/', {
+      const res = await fetch('https://poultry-farming.onrender.com/api/auth/register/', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         credentials: 'include',
         body: JSON.stringify({
           full_name: form.fullName,
           email: form.email,
+          username: form.username,
           phone: form.phone,
           farm_name: form.farmName,
           password: form.password,
@@ -149,6 +149,12 @@ const Register = () => {
               <label htmlFor="email">Email</label>
               <input id="email" name="email" type="email" value={form.email} onChange={update}
                 autoComplete="email" placeholder="you@example.com" required />
+            </div>
+
+            <div className="rg-field">
+              <label htmlFor="username">Username</label>
+              <input id="username" name="username" value={form.username} onChange={update}
+                autoComplete="username" placeholder="e.g. tobi_ogola" required />
             </div>
 
             <div className="rg-row">

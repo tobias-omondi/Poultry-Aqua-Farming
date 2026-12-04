@@ -91,22 +91,23 @@ h1, h2, h3, .lg-title, .lg-h1, .lg-species-name, .lg-feature-title, .lg-stat-num
 }
 .login-form-group input {
     width: 100%;
-    padding: 8px;
+    padding: 14px;
     border: 1px solid var(--rule);
     border-radius: 4px;
     font-size: 14px;
+    outline: none;
 }
 .login-form-group input:focus {
     outline: none;
     border-color: var(--sage);
     box-shadow: 0 0 0 2px var(--sage-light);
     color: var(--text);
-    transition: all 0.3s ease-in-ou;
+    transition: all 0.3s ease-in-out;
 }
 .signup-button{
     padding: 10px 20px;
     background-color: var(--sage);
     color: var(--white);
     border: none;
-    font-size: 15rem;
+    font-size: 15px;
 }
